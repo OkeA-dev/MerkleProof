@@ -29,6 +29,8 @@ contract CounterTest is Test {
         vm.startPrank(attackerAddress);
         //Carry out the attack here
         // The attacker tries to mint during the presale without being whitelisted
+        bytes32[] memory proof; 
+        furry.presaleMint(proof, merkleRoot);
         
 
         
